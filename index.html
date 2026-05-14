@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adeemah's Salon – Elegance Redefined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo-link" onclick="showPage('home')">
+
+        <div class="logo-text">
+          <span class="logo-name">Adeemah's</span>
+          <span class="logo-sub">Salon</span>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="#" onclick="showPage('home')" data-page="home">Home</a>
+        <a href="#" onclick="showPage('services')" data-page="services">Services</a>
+        <a href="#" onclick="showPage('booking')" data-page="booking">Book Now</a>
+        <a href="#" onclick="showPage('offers')" data-page="offers">Offers</a>
+        <a href="#" onclick="showPage('contact')" data-page="contact">Contact</a>
+        <a href="#" onclick="showPage('admin')" data-page="admin" class="admin-link">Admin</a>
+      </nav>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#" onclick="showPage('home');toggleMenu()">Home</a>
+      <a href="#" onclick="showPage('services');toggleMenu()">Services</a>
+      <a href="#" onclick="showPage('booking');toggleMenu()">Book Now</a>
+      <a href="#" onclick="showPage('offers');toggleMenu()">Offers</a>
+      <a href="#" onclick="showPage('contact');toggleMenu()">Contact</a>
+      <a href="#" onclick="showPage('admin');toggleMenu()">Admin</a>
+    </div>
+  </header>
+
+  <!-- ========== PAGE: HOME ========== -->
+  <main id="page-home" class="page active">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Welcome to</p>
+        <h1 class="hero-title">Adeemah's<br /><em>Salon</em></h1>
+        <p class="hero-tagline">Where beauty meets artistry — every visit, a transformation.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showPage('booking')">Book Appointment</button>
+          <button class="btn-ghost"
+            onclick="document.getElementById('about-section').scrollIntoView({behavior:'smooth'})">Our Story</button>
+        </div>
+      </div>
+      <div class="hero-floats">
+        <div class="float-tag f1">✦ Hair Styling</div>
+        <div class="float-tag f2">✦ Facials</div>
+        <div class="float-tag f3">✦ Bridal</div>
+      </div>
+      <div class="hero-scroll-hint">scroll ↓</div>
+    </section>
+
+    <!-- Quick Services Strip -->
+    <section class="services-strip">
+      <div class="strip-items" id="strip-services"></div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about-section">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <div class="about-img-placeholder">
+              <img
+                src="https://thumbs.dreamstime.com/b/creative-illustration-beauty-women-hair-salon-logo-design-creative-illustration-beauty-women-hair-salon-logo-167371288.jpg"
+                alt="">
+              <rect width="200" height="260" rx="100" fill="var(--blush)" />
+              <ellipse cx="100" cy="80" rx="38" ry="40" fill="var(--accent)" />
+              <path d="M60 80 Q50 55 62 45 Q70 36 80 46" fill="var(--mauve)" opacity="0.7" />
+              <path d="M140 80 Q150 55 138 45 Q130 36 120 46" fill="var(--mauve)" opacity="0.7" />
+              <ellipse cx="88" cy="78" rx="5" ry="6" fill="var(--deep)" />
+              <ellipse cx="112" cy="78" rx="5" ry="6" fill="var(--deep)" />
+              <path d="M88 92 Q100 100 112 92" stroke="var(--rose)" stroke-width="2" fill="none"
+                stroke-linecap="round" />
+              <path
+                d="M50 110 Q45 145 50 180 Q65 220 100 225 Q135 220 150 180 Q155 145 150 110 Q128 100 100 102 Q72 100 50 110Z"
+                fill="var(--petal)" />
+              <rect x="75" y="200" width="50" height="55" rx="6" fill="var(--accent)" opacity="0.7" />
+              <path d="M50 115 Q35 130 38 165" stroke="var(--petal)" stroke-width="18" stroke-linecap="round"
+                fill="none" />
+              <path d="M150 115 Q165 130 162 165" stroke="var(--petal)" stroke-width="18" stroke-linecap="round"
+                fill="none" />
+              <circle cx="60" cy="55" r="8" fill="var(--rose)" opacity="0.4" />
+              <circle cx="145" cy="45" r="5" fill="var(--lavender)" opacity="0.5" />
+              <circle cx="30" cy="140" r="10" fill="var(--lavender)" opacity="0.3" />
+              <circle cx="170" cy="160" r="7" fill="var(--rose)" opacity="0.3" />
+              </svg>
+            </div>
+            <div class="about-badge">Est. 2018</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">Born from passion,<br /><em>built on expertise</em></h2>
+          <p>Adeemah's Salon was founded with a single vision: to create a sanctuary where every client feels seen,
+            celebrated, and truly beautiful. What began as a modest studio has grown into one of the city's most trusted
+            names in hair and beauty.</p>
+          <p>With over 6 years of experience, our team of skilled stylists brings artistry and care to every service —
+            from everyday cuts to bridal transformations.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Years of Excellence</span></div>
+            <div class="stat"><span class="stat-num">2k+</span><span class="stat-label">Happy Clients</span></div>
+            <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Expert Stylists</span></div>
+          </div>
+          <button class="btn-primary" onclick="showPage('services')">Explore Services</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+      <div class="section-header center">
+        <p class="section-eyebrow">Gallery</p>
+        <h2 class="section-title">Our Work Speaks<br /><em>for Itself</em></h2>
+      </div>
+      <div class="gallery-grid" id="home-gallery"></div>
+    </section>
+
+  </main>
+
+  <!-- ========== PAGE: SERVICES ========== -->
+  <main id="page-services" class="page">
+    <div class="page-hero-sm">
+      <p class="section-eyebrow">What We Offer</p>
+      <h1 class="section-title">Our <em>Services</em></h1>
+    </div>
+    <section class="services-page-section">
+      <div class="services-grid" id="services-grid"></div>
+    </section>
+  </main>
+
+  <!-- ========== PAGE: BOOKING ========== -->
+  <main id="page-booking" class="page">
+    <div class="page-hero-sm">
+      <p class="section-eyebrow">Reserve Your Slot</p>
+      <h1 class="section-title">Book an <em>Appointment</em></h1>
+    </div>
+    <section class="booking-section">
+      <div class="booking-grid">
+        <div class="booking-info">
+          <h3>Why Book with Us?</h3>
+          <ul class="booking-perks">
+            <li>✦ Instant confirmation</li>
+            <li>✦ Choice of your preferred stylist</li>
+            <li>✦ Flexible rescheduling</li>
+            <li>✦ Reminder notifications</li>
+          </ul>
+          <div class="booking-hours">
+            <h4>Opening Hours</h4>
+            <p>Mon – Sat: <strong>9:00 AM – 9:00 PM</strong></p>
+            <p>Sunday: <strong>11:00 AM – 6:00 PM</strong></p>
+          </div>
+        </div>
+        <div class="booking-form-wrap">
+          <div id="booking-success" class="success-message hidden">
+            <div class="success-icon">✓</div>
+            <h3>Appointment Confirmed!</h3>
+            <p id="booking-confirm-text"></p>
+            <button class="btn-primary" onclick="resetBooking()">Book Another</button>
+          </div>
+          <div id="booking-form-container">
+            <h3>Fill in Your Details</h3>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="b-name" placeholder="Your full name" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" id="b-phone" placeholder="+92 300 0000000" />
+            </div>
+            <div class="form-group">
+              <label>Select Service</label>
+              <select id="b-service">
+                <option value="">-- Choose a service --</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Date</label>
+                <input type="date" id="b-date" />
+              </div>
+              <div class="form-group">
+                <label>Time</label>
+                <select id="b-time">
+                  <option value="">-- Select time --</option>
+                  <option>9:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>3:00 PM</option>
+                  <option>4:00 PM</option>
+                  <option>5:00 PM</option>
+                  <option>6:00 PM</option>
+                  <option>7:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Notes (Optional)</label>
+              <textarea id="b-notes" rows="3" placeholder="Any special requests or details..."></textarea>
+            </div>
+            <div id="booking-error" class="error-msg hidden"></div>
+            <button class="btn-primary full-width" onclick="submitBooking()">Confirm Appointment</button>
+          </div>
+        </div>
+      </div>
+      <div class="appointments-list-wrap">
+        <h3>Recent Appointments</h3>
+        <div id="appointments-list" class="appointments-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PAGE: OFFERS ========== -->
+  <main id="page-offers" class="page">
+    <div class="page-hero-sm">
+      <p class="section-eyebrow">Special Deals</p>
+      <h1 class="section-title">Offers &amp; <em>Packages</em></h1>
+    </div>
+    <section class="offers-section">
+      <div class="offers-grid" id="offers-grid"></div>
+    </section>
+  </main>
+
+  <!-- ========== PAGE: CONTACT ========== -->
+  <main id="page-contact" class="page">
+    <div class="page-hero-sm">
+      <p class="section-eyebrow">Get in Touch</p>
+      <h1 class="section-title">Contact <em>Us</em></h1>
+    </div>
+    <section class="contact-section">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h4>Location</h4>
+            <p>12-B, Gulshan-e-Iqbal Block 7,<br />Karachi, Sindh</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h4>Phone / WhatsApp</h4>
+            <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+            <a href="https://wa.me/923001234567" class="whatsapp-btn" target="_blank">💬 Chat on WhatsApp</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🕐</div>
+            <h4>Opening Hours</h4>
+            <p>Mon – Sat: 9:00 AM – 9:00 PM<br />Sunday: 11:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <h3>Send Us a Message</h3>
+          <div id="contact-success" class="success-message hidden">
+            <div class="success-icon">✓</div>
+            <h3>Message Sent!</h3>
+            <p>We'll get back to you within 24 hours.</p>
+            <button class="btn-primary" onclick="resetContact()">Send Another</button>
+          </div>
+          <div id="contact-form-container">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" id="c-name" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="c-email" placeholder="you@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea id="c-msg" rows="5" placeholder="How can we help you?"></textarea>
+            </div>
+            <div id="contact-error" class="error-msg hidden"></div>
+            <button class="btn-primary full-width" onclick="submitContact()">Send Message</button>
+          </div>
+        </div>
+      </div>
+      <div class="map-section">
+        <h3>Find Us</h3>
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.7489!2d67.0811!3d24.9008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDU0JzAzLjAiTiA2N8KwMDQnNTIuMCJF!5e0!3m2!1sen!2s!4v1234567890"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Salon Location">
+          </iframe>
+        </div>
+      </div>
+      <div class="messages-list-wrap">
+        <h3>Received Messages</h3>
+        <div id="messages-list" class="messages-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PAGE: ADMIN ========== -->
+  <main id="page-admin" class="page">
+    <div id="admin-login-wrap">
+      <div class="admin-login-box">
+        <div class="admin-logo-row">
+
+          <span>Admin Portal</span>
+        </div>
+        <h2>Welcome Back</h2>
+        <p class="admin-subtitle">Sign in to manage your salon</p>
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="admin-user" placeholder="admin" />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="admin-pass" placeholder="••••••••" />
+        </div>
+        <div id="admin-error" class="error-msg hidden"></div>
+        <button class="btn-primary full-width" onclick="adminLogin()">Sign In</button>
+        <p class="admin-hint">Default: admin / salon2024</p>
+      </div>
+    </div>
+
+    <div id="admin-dashboard" class="hidden">
+      <div class="admin-header-bar">
+        <h2>Dashboard</h2>
+        <button class="btn-ghost small" onclick="adminLogout()">Sign Out</button>
+      </div>
+      <div class="admin-stats-row" id="admin-stats"></div>
+      <div class="admin-tabs">
+        <button class="tab-btn active" onclick="switchTab('services-tab', this)">Services</button>
+        <button class="tab-btn" onclick="switchTab('offers-tab', this)">Offers</button>
+        <button class="tab-btn" onclick="switchTab('gallery-tab', this)">Gallery</button>
+        <button class="tab-btn" onclick="switchTab('appointments-tab', this)">Appointments</button>
+        <button class="tab-btn" onclick="switchTab('messages-tab', this)">Messages</button>
+      </div>
+
+      <!-- Services Tab -->
+      <div class="tab-content active" id="services-tab">
+        <div class="admin-section-header">
+          <h3>Manage Services</h3>
+          <button class="btn-primary small" onclick="toggleAddService()">+ Add Service</button>
+        </div>
+        <div class="add-form hidden" id="add-service-form">
+          <div class="form-row">
+            <div class="form-group"><label>Service Name</label><input type="text" id="sv-name"
+                placeholder="e.g. Hair Cut" /></div>
+            <div class="form-group"><label>Category</label>
+              <select id="sv-cat">
+                <option>Hair</option>
+                <option>Skin</option>
+                <option>Nails</option>
+                <option>Bridal</option>
+                <option>Beard</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Price (PKR)</label><input type="number" id="sv-price" placeholder="1500" />
+            </div>
+            <div class="form-group"><label>Duration (min)</label><input type="number" id="sv-dur" placeholder="45" />
+            </div>
+          </div>
+          <div class="form-group"><label>Description</label><textarea id="sv-desc" rows="2"></textarea></div>
+          <button class="btn-primary" onclick="addService()">Save Service</button>
+          <button class="btn-ghost" onclick="toggleAddService()">Cancel</button>
+        </div>
+        <div id="admin-services-list" class="admin-list"></div>
+      </div>
+
+      <!-- Offers Tab -->
+      <div class="tab-content hidden" id="offers-tab">
+        <div class="admin-section-header">
+          <h3>Manage Offers</h3>
+          <button class="btn-primary small" onclick="toggleAddOffer()">+ Add Offer</button>
+        </div>
+        <div class="add-form hidden" id="add-offer-form">
+          <div class="form-row">
+            <div class="form-group"><label>Offer Title</label><input type="text" id="of-title"
+                placeholder="Bridal Package" /></div>
+            <div class="form-group"><label>Discount</label><input type="text" id="of-disc" placeholder="20% Off" />
+            </div>
+          </div>
+          <div class="form-group"><label>Description</label><textarea id="of-desc" rows="2"></textarea></div>
+          <div class="form-row">
+            <div class="form-group"><label>Original Price (PKR)</label><input type="number" id="of-orig"
+                placeholder="5000" /></div>
+            <div class="form-group"><label>Offer Price (PKR)</label><input type="number" id="of-price"
+                placeholder="4000" /></div>
+          </div>
+          <div class="form-group"><label>Valid Until</label><input type="date" id="of-valid" /></div>
+          <button class="btn-primary" onclick="addOffer()">Save Offer</button>
+          <button class="btn-ghost" onclick="toggleAddOffer()">Cancel</button>
+        </div>
+        <div id="admin-offers-list" class="admin-list"></div>
+      </div>
+
+      <!-- Gallery Tab -->
+      <div class="tab-content hidden" id="gallery-tab">
+        <div class="admin-section-header">
+          <h3>Manage Gallery</h3>
+          <button class="btn-primary small" onclick="toggleAddGallery()">+ Add Image</button>
+        </div>
+        <div class="add-form hidden" id="add-gallery-form">
+          <div class="form-row">
+            <div class="form-group"><label>Image URL</label><input type="url" id="g-url" placeholder="https://..." />
+            </div>
+            <div class="form-group"><label>Caption</label><input type="text" id="g-cap" placeholder="Bridal Updo" />
+            </div>
+          </div>
+          <div class="form-group"><label>Category</label>
+            <select id="g-cat">
+              <option>Hair</option>
+              <option>Before/After</option>
+              <option>Bridal</option>
+              <option>Salon</option>
+              <option>Nails</option>
+            </select>
+          </div>
+          <button class="btn-primary" onclick="addGalleryItem()">Add to Gallery</button>
+          <button class="btn-ghost" onclick="toggleAddGallery()">Cancel</button>
+        </div>
+        <div id="admin-gallery-list" class="admin-gallery-grid"></div>
+      </div>
+
+      <!-- Appointments Tab -->
+      <div class="tab-content hidden" id="appointments-tab">
+        <h3>All Appointments</h3>
+        <div id="admin-appointments-list" class="admin-list"></div>
+      </div>
+
+      <!-- Messages Tab -->
+      <div class="tab-content hidden" id="messages-tab">
+        <h3>All Messages</h3>
+        <div id="admin-messages-list" class="admin-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+
+        <ellipse cx="30" cy="12" rx="10" ry="11" fill="var(--accent)" />
+        <path d="M20 10 Q16 4 20 2 Q24 0 26 5" fill="var(--petal)" stroke="var(--mauve)" stroke-width="0.5" />
+        <path d="M40 10 Q44 4 40 2 Q36 0 34 5" fill="var(--petal)" stroke="var(--mauve)" stroke-width="0.5" />
+        <ellipse cx="26" cy="11" rx="1.5" ry="2" fill="var(--deep)" />
+        <ellipse cx="34" cy="11" rx="1.5" ry="2" fill="var(--deep)" />
+        <path d="M26 16 Q30 19 34 16" fill="none" stroke="var(--mauve)" stroke-width="1" stroke-linecap="round" />
+        <path d="M15 26 Q12 40 14 55 Q20 65 30 66 Q40 65 46 55 Q48 40 45 26 Q38 22 30 23 Q22 22 15 26Z"
+          fill="var(--petal)" />
+        <path d="M14 55 Q10 65 12 72 Q20 78 30 79 Q40 78 48 72 Q50 65 46 55" fill="var(--accent)" opacity="0.6" />
+        <path d="M14 28 Q8 35 10 50" fill="none" stroke="var(--petal)" stroke-width="5" stroke-linecap="round" />
+        <path d="M46 28 Q52 35 50 50" fill="none" stroke="var(--petal)" stroke-width="5" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="footer-name">Adeemah's Salon</div>
+          <div class="footer-tagline">Elegance Redefined</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('services')">Services</a>
+        <a href="#" onclick="showPage('booking')">Book Now</a>
+        <a href="#" onclick="showPage('offers')">Offers</a>
+        <a href="#" onclick="showPage('contact')">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p>12-B Gulshan-e-Iqbal, Karachi</p>
+        <p>+92 300 1234567</p>
+        <p>adeemahsalon@email.com</p>
+      </div>
+      <div class="footer-social">
+        <h5>Follow Us</h5>
+        <div class="social-row">
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">FB</a>
+          <a href="#" class="social-btn">TT</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+
+    </div>
+  </footer>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
+</body>
+
+</html>
